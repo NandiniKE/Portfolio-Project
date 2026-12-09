@@ -10,6 +10,19 @@ the following form: YYYY.0M.0D.
 
 - Fixed an issue where the course URLs dropped the `web-sw1` paths
 
+## [2026.12.09]
+
+### Added
+
+- Designed kernel and enhanced interfaces for BookList component
+- Created a component hierarchy diagram for BookList
+
+### Updated
+
+- Changed design from MusicPlaylist to BookList
+- Changed design to include reading statuses and book reviews
+- Updated kernel and secondary methods to work with books
+
 ## [2026.11.13]
 
 ### Added
