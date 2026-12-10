@@ -10,6 +10,19 @@ the following form: YYYY.0M.0D.
 
 - Fixed an issue where the course URLs dropped the `web-sw1` paths
 
+## 2026.12.09
+
+### Added
+
+- Designed kernel implementation for BookList component
+- Implemented all kernel and Standard methods
+- Added representation convention and correspondence
+
+### Updated
+
+- Changed design to use three sequences to store book titles,
+  reading statuses, and reviews
+
 ## [2026.12.09]
 
 ### Added
