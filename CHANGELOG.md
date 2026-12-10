@@ -10,6 +10,19 @@ the following form: YYYY.0M.0D.
 
 - Fixed an issue where the course URLs dropped the `web-sw1` paths
 
+## 2026.12.09
+
+### Added
+
+- Designed abstract class for BookList component
+- Implemented secondary methods using kernel methods
+- Implemented toString, equals, and hashCode
+
+### Updated
+
+- Added a helper method to find the position of a book
+- Added assertions to check method preconditions
+
 ## [2026.12.09]
 
 ### Added
