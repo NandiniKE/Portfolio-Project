@@ -14,14 +14,14 @@ the following form: YYYY.0M.0D.
 
 ### Added
 
-- Designed abstract class for BookList component
-- Implemented secondary methods using kernel methods
-- Implemented toString, equals, and hashCode
+- Designed kernel implementation for BookList component
+- Implemented all kernel and Standard methods
+- Added representation convention and correspondence
 
 ### Updated
 
-- Added a helper method to find the position of a book
-- Added assertions to check method preconditions
+- Changed design to use three sequences to store book titles,
+  reading statuses, and reviews
 
 ## [2026.12.09]
 
