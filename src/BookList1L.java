@@ -1,8 +1,4 @@
-package components.booklist;
-
-import javax.sound.midi.Sequence;
-
-import components.booklist.BookListKernel.ReadingStatus;
+import components.sequence.Sequence;
 import components.sequence.Sequence1L;
 
 /**

@@ -305,18 +305,18 @@ Take some time to fill them out honestly.
 > complete the portfolio project, how much better (or worse) do you think you
 > understand software development and why?
 
-<!-- TODO: discuss -->
+I understand software development better now because I got to design my own component instead of following a design that was already given to me. I also learned how much planning goes into a project before actually writing the code.
 
 > Also, did the portfolio project surface any gaps in your own knowledge of
 > software development. If so, what are those gaps and how did you address them?
 
-<!-- TODO: discuss -->
+I struggled a little with deciding which methods belonged in the kernel and which were secondary. I also had trouble with GitHub branches. Going back to examples from class and working through my errors helped me understand these things better.
 
 > Finally, as a part of completing the portfolio project, to what extent has
 > your perspective of software development changed, if at all? In other words,
 > is software development something you still enjoy? If not, why not?
 
-<!-- TODO: discuss -->
+I still enjoy software development. Debugging can get frustrating, but I liked being able to work on something I was actually interested in instead of a given assignment.
 
 > One of the challenges of completing the portfolio project is picking up a lot
 > of skills on your own. Some of these skills are, of course, software skills.
@@ -324,25 +324,28 @@ Take some time to fill them out honestly.
 > this process. Therefore, the first question is what skills did you pick up
 > through this process?
 
-<!-- TODO: discuss -->
+I got more comfortable with interfaces, abstract classes, JUnit testing, and using GitHub. I also learned how to break a bigger project into smaller, more manageable parts.
 
 > The follow-up question is: could you rephrase these skills you picked up
 > as bullet points that you could put on a resume? Try it below.
 
-<!-- TODO: discuss -->
+- Designed and developed a custom Java component.
+- Used JUnit to write test cases.
+- Used GitHub for version control.
+- Applied object-oriented programming and design by contract.
 
 > Next, how has working on this project affected your career trajectory?
 > In other words, do you now hate the topic you picked? Or, are you even more
 > interested in it? Both outcomes are valuable to your personal development.
 
-<!-- TODO: discuss -->
+This project made me more interested in creating my own applications. I would like to eventually turn my book list into something I could actually use with a user interface.
 
 > Finally, consider the skills you've picked up and your current career
 > trajectory. What are some things you could do to continue on your
 > career trajectory? Also, who are some mentors you could contact to help
 > you stay on your path?
 
-<!-- TODO: discuss -->
+I want to work on more personal projects and improve my programming skills. I could reach out to professors, TAs, and other students for advice. I also want to gain more experience through internships.
 
 ### Changelog
 
