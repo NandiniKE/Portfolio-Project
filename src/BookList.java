@@ -1,5 +1,3 @@
-package components.booklist;
-
 /**
  * BookList enhanced component.
  */

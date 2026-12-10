@@ -14,6 +14,19 @@ the following form: YYYY.0M.0D.
 
 ### Added
 
+- Designed test suite for BookList component
+- Designed two different use cases for BookList component
+- Added JUnit tests for kernel, Standard, and secondary methods
+
+### Updated
+
+- Updated README to explain the component and its use cases
+- Fixed package declarations and organized project files
+
+## 2026.12.09
+
+### Added
+
 - Designed kernel implementation for BookList component
 - Implemented all kernel and Standard methods
 - Added representation convention and correspondence

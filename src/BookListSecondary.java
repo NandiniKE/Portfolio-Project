@@ -1,5 +1,3 @@
-package components.booklist;
-
 /**
  * Secondary methods for BookList.
  */

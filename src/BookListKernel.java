@@ -1,5 +1,3 @@
-package components.booklist;
-
 import components.standard.Standard;
 
 /**
